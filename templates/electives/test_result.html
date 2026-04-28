@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2>Result</h2>
+
+<p>Test Score: {{ score }}</p>
+<p>Final Score: {{ final_score }}</p>
+
+{% if eligible %}
+    <h3 style="color:green;">Eligible ✅</h3>
+{% else %}
+    <h3 style="color:red;">Not Eligible ❌</h3>
+{% endif %}
+
+{% endblock %}

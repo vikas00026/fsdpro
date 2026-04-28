@@ -1,0 +1,12 @@
+body.dark {
+    background: #121212;
+    color: white;
+}
+
+.card {
+    border-radius: 10px;
+}
+
+.progress {
+    height: 25px;
+}
